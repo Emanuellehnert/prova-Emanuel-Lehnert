@@ -1,0 +1,2 @@
+-- Active: 1780522340291@@127.0.0.1@3307@industria_db
+SELECT *

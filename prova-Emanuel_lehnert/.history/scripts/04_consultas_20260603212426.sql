@@ -1,0 +1,74 @@
+-- Active: 1780522340291@@127.0.0.1@3307@industria_db
+SELECT *
+from setores
+
+SELECT *
+from Funcionarios
+
+SELECT *
+from Produtos_Industriais
+
+
+SELECT *
+from Funcionarios
+where Data_admissao > 2026-20-01
+SELECT *
+
+
+
+SELECT *
+from Produtos_Industriais
+where Quantidade_estoque > 20
+
+SELECT *
+from Fornecedores
+where Cidade = 'Tocantins'
+
+SELECT *
+
+
+
+SELECT *
+
+
+
+
+SELECT *
+
+
+
+
+SELECT *
+
+
+
+
+SELECT *
+
+
+
+
+
+SELECT *
+
+
+
+
+
+SELECT *
+
+
+
+
+SELECT *
+
+
+
+
+SELECT *
+
+
+
+
+
+SELECT *

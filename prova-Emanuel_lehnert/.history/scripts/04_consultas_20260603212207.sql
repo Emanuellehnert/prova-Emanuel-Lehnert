@@ -1,0 +1,74 @@
+-- Active: 1780522340291@@127.0.0.1@3307@industria_db
+SELECT *
+from setores
+
+SELECT *
+from Funcionarios
+
+SELECT *
+from Produtos_Industriais
+
+
+SELECT *
+from Funcionarios
+where Data_admissao 
+SELECT *
+
+
+
+SELECT *
+
+
+
+SELECT *
+
+
+
+SELECT *
+
+
+
+SELECT *
+
+
+
+
+SELECT *
+
+
+
+
+SELECT *
+
+
+
+
+SELECT *
+
+
+
+
+
+SELECT *
+
+
+
+
+
+SELECT *
+
+
+
+
+SELECT *
+
+
+
+
+SELECT *
+
+
+
+
+
+SELECT *

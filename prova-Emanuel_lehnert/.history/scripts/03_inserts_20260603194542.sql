@@ -1,0 +1,28 @@
+-- Active: 1780522340291@@127.0.0.1@3307@industria_db
+insert into Setores (Nome, Localização) values 
+('Usinagem', 'Prédio A'),
+('Soldagem', 'Prédio B'),
+('Pintura', 'Prédio C'),
+('Montagem', 'Prédio D'),
+('Qualidade', 'Prédio E'); 
+insert into Funcionarios (Nome, CPF, Cargo, Salario, Data_admissao) values 
+('Emanuel Lehnert', '123.456.789-00', 'Engenheiro de Produção', 8000.00, '2020-01-15'),
+('Maria Silva', '987.654.321-00', 'Técnica de Qualidade', 4500.00, '2019-03-10'),
+('João Pereira', '111.222.333-44', 'Operador de Máquinas', 3000.00, '2021-06-20'),
+('Ana Costa', '555.666.777-88', 'Supervisor de Montagem', 6000.00, '2018-11-05'),
+('Carlos Souza', '999.888.777-66', 'Analista de Logística', 5000.00, '2022-02-01')
+('Fernando Lima', '222.333.444-55', 'Técnico de Manutenção', 4000.00, '2020-09-30')
+('João Silva', '333.444.555-66', 'Auxiliar de Produção', 2500.00, '2021-12-15')
+('Mariana Oliveira', '444.555.666-77', 'Engenheira de Processos', 7500.00, '2019-05-20')
+('Ricardo Alves', '555.666.777-88', 'Técnico de Segurança do Trabalho', 4200.00, '2020-03-10')
+("Lucas Santos", "666.777.888-99", "Analista de Controle de Qualidade", 4800.00, "2021-08-25");
+
+insert into Produtos_Industriais (Codigo, Nome, Descrição, Preço, Quantidade_estoque) values
+('1111', 'Arruela', 'arruela top', 10, 34),
+('1112', 'Parafuso', 'Parafusa', 45, 50),
+('1113', 'Prego', 'Prego que prega', 14, 70),
+('1111', 'Tubo hidraulico', 'tubo forte', 5, 87),
+('1111', 'Arruela', 'arruela top', 10, 34),
+
+
+
